@@ -403,3 +403,13 @@ make release              # git-cliff + goreleaser (CI runs this on the tag)
 ## License
 
 [GPL-3.0](./LICENSE).
+
+## Verifying artifacts with BloodVessel
+
+Example: independently verify a reproducible nix-oci layout
+
+```sh
+bloodvessel verify layer.tar.gz sha256:<64-hex> <size>
+```
+
+See https://github.com/z99wE/BloodVessel (MIT, npm: bloodvessel).
